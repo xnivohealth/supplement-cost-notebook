@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xnivohealth.github.io/supplement-cost-notebook/sitemap.xml
